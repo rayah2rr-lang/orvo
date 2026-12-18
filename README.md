@@ -56,7 +56,7 @@ others behind the same switch.
 On any Linux machine with root (a small VPS, a free-tier VM, a spare box):
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/<owner>/orvo/main/install.sh -o install.sh
+curl -fsSL https://raw.githubusercontent.com/rayah2rr-lang/orvo/main/install.sh -o install.sh
 sudo TELEGRAM_BOT_TOKEN=123:abc OWNER_CHAT_ID=133388361 \
      OPENROUTER_API_KEY=sk-or-... sh install.sh
 ```
